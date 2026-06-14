@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: chatbot
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_agent
+    username: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+openai:
+  api:
+    key: ${$API_OPENAI}

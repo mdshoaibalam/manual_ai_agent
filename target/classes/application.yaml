@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: chatbot
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_agent
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+openai:
+  api:
+    key: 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
